@@ -1,0 +1,8 @@
+{
+  "name": "MR. DANLADI",
+  "description": "A modern, brandable video conferencing app with 1:1 and group video calls, screen sharing, recording, live captions, and more.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
